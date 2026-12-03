@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- v0.4: retargeted from .NET 8 (self-contained single file, ~187 MB)
+         to .NET Framework 4.8, which ships with Windows 10/11. The exe is
+         now a few hundred KB; WinRT APIs come from the Microsoft.Windows.
+         SDK.Contracts reference assemblies and are resolved from the OS at
+         runtime (the same approach as the user's original layer-display
+         app). Building on Linux works via Microsoft.NETFramework.
+         ReferenceAssemblies. -->
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>LiNEA40KeymapDisplay</AssemblyName>
+    <RootNamespace>LiNEA40KeymapDisplay</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>0.5.1</Version>
+    <!-- No PublishSingleFile / SelfContained / RuntimeIdentifier: the
+         framework is the Windows built-in one. -->
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+    <PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.22621.755" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.WindowsRuntime" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Bundled initial keymap definition (embedded fallback; an exe-folder
+         LiNEA40-keymap.json, when present, takes precedence). -->
+    <EmbeddedResource Include="..\definition\LiNEA40-keymap.json">
+      <LogicalName>LiNEA40KeymapDisplay.LiNEA40-keymap.json</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

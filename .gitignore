@@ -1,0 +1,5 @@
+bin/
+obj/
+*.user
+settings.json
+debug.log

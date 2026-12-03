@@ -1,0 +1,9187 @@
+{
+ "generated_at": "2026-12-03T09:32:28+00:00",
+ "source": {
+  "repo": "gilldish/zmk-config-LiNEA40",
+  "file": "config/LiNEA40.keymap",
+  "commit": "2e9e3cf"
+ },
+ "layout": {
+  "keys": [
+   {
+    "pos": 0,
+    "half": "L",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 1,
+    "half": "L",
+    "x": 1.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 2,
+    "half": "L",
+    "x": 2.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 3,
+    "half": "L",
+    "x": 3.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 4,
+    "half": "L",
+    "x": 4.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 5,
+    "half": "R",
+    "x": 8.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 6,
+    "half": "R",
+    "x": 9.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 7,
+    "half": "R",
+    "x": 10.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 8,
+    "half": "R",
+    "x": 11.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 9,
+    "half": "R",
+    "x": 12.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 10,
+    "half": "L",
+    "x": 0.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 11,
+    "half": "L",
+    "x": 1.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 12,
+    "half": "L",
+    "x": 2.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 13,
+    "half": "L",
+    "x": 3.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 14,
+    "half": "L",
+    "x": 4.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 15,
+    "half": "R",
+    "x": 8.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 16,
+    "half": "R",
+    "x": 9.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 17,
+    "half": "R",
+    "x": 10.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 18,
+    "half": "R",
+    "x": 11.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 19,
+    "half": "R",
+    "x": 12.0,
+    "y": 1.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 20,
+    "half": "L",
+    "x": 0.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 21,
+    "half": "L",
+    "x": 1.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 22,
+    "half": "L",
+    "x": 2.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 23,
+    "half": "L",
+    "x": 3.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 24,
+    "half": "L",
+    "x": 4.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 25,
+    "half": "R",
+    "x": 8.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 26,
+    "half": "R",
+    "x": 9.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 27,
+    "half": "R",
+    "x": 10.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 28,
+    "half": "R",
+    "x": 11.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 29,
+    "half": "R",
+    "x": 12.0,
+    "y": 2.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 30,
+    "half": "L",
+    "x": 0.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 31,
+    "half": "L",
+    "x": 1.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 32,
+    "half": "L",
+    "x": 2.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 33,
+    "half": "L",
+    "x": 3.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 34,
+    "half": "L",
+    "x": 4.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 35,
+    "half": "L",
+    "x": 5.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 36,
+    "half": "R",
+    "x": 7.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 37,
+    "half": "R",
+    "x": 8.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 38,
+    "half": "R",
+    "x": 10.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 39,
+    "half": "R",
+    "x": 11.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   },
+   {
+    "pos": 40,
+    "half": "R",
+    "x": 12.0,
+    "y": 3.0,
+    "w": 1.0,
+    "h": 1.0
+   }
+  ],
+  "encoders": [
+   {
+    "id": "left",
+    "x": 3.0,
+    "y": 3.0
+   }
+  ],
+  "trackball": {
+   "x": 9.0,
+   "y": 3.0
+  }
+ },
+ "layers": [
+  {
+   "index": 0,
+   "name": "BASE",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "key",
+     "label": "P",
+     "sub": "Alt / Win: Tab",
+     "tap": "P",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "Z",
+     "sub": "Ctrl: Ctrl+W",
+     "tap": "Z",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "key",
+     "label": "H",
+     "sub": null,
+     "tap": "H",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "F",
+     "sub": "Ctrl: Ctrl+R",
+     "tap": "F",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "key",
+     "label": "←",
+     "sub": "Ctrl: Ctrl+T",
+     "tap": "LEFT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "key",
+     "label": "→",
+     "sub": null,
+     "tap": "RIGHT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "Q",
+     "sub": null,
+     "tap": "Q",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "key",
+     "label": "O",
+     "sub": null,
+     "tap": "O",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "layertap",
+     "label": "W",
+     "sub": "長押し L16",
+     "tap": "W",
+     "hold": "Layer 16",
+     "layer": 16
+    },
+    {
+     "pos": 9,
+     "kind": "key",
+     "label": "X",
+     "sub": null,
+     "tap": "X",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "key",
+     "label": "D",
+     "sub": null,
+     "tap": "D",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "S",
+     "sub": "Ctrl: Ctrl+A",
+     "tap": "S",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "N",
+     "sub": "Ctrl: Ctrl+S",
+     "tap": "N",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "key",
+     "label": "T",
+     "sub": null,
+     "tap": "T",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "key",
+     "label": "G",
+     "sub": "Ctrl: Ctrl+F",
+     "tap": "G",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "L",
+     "sub": null,
+     "tap": "L",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "A",
+     "sub": null,
+     "tap": "A",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "key",
+     "label": "I",
+     "sub": null,
+     "tap": "I",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "key",
+     "label": "U",
+     "sub": null,
+     "tap": "U",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "layertap",
+     "label": "E",
+     "sub": "長押し L14",
+     "tap": "E",
+     "hold": "Layer 14",
+     "layer": 14
+    },
+    {
+     "pos": 20,
+     "kind": "holdtap",
+     "label": "B",
+     "sub": "長押し Shift L",
+     "tap": "B",
+     "hold": "LEFT_SHIFT",
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "key",
+     "label": "R",
+     "sub": "Ctrl: Ctrl+Z",
+     "tap": "R",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "M",
+     "sub": "Ctrl: Ctrl+X",
+     "tap": "M",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "key",
+     "label": "C",
+     "sub": null,
+     "tap": "C",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "key",
+     "label": "K",
+     "sub": "Ctrl: Ctrl+V",
+     "tap": "K",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "key",
+     "label": "Y",
+     "sub": null,
+     "tap": "Y",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": ",",
+     "sub": null,
+     "tap": "COMMA",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "key",
+     "label": "J",
+     "sub": null,
+     "tap": "J",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "key",
+     "label": ".",
+     "sub": null,
+     "tap": "DOT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "holdtap",
+     "label": "V",
+     "sub": "長押し Shift R",
+     "tap": "V",
+     "hold": "RIGHT_SHIFT",
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "key",
+     "label": "Ctrl L",
+     "sub": null,
+     "tap": "LCTRL",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "key",
+     "label": "Win L",
+     "sub": null,
+     "tap": "LEFT_WIN",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "key",
+     "label": "Alt L",
+     "sub": null,
+     "tap": "LEFT_ALT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "layertap",
+     "label": "Space",
+     "sub": "長押し L9",
+     "tap": "SPACE",
+     "hold": "Layer 9",
+     "layer": 9
+    },
+    {
+     "pos": 35,
+     "kind": "layertap",
+     "label": "Tab",
+     "sub": "長押し L12 数字",
+     "tap": "TAB",
+     "hold": "Layer 12",
+     "layer": 12
+    },
+    {
+     "pos": 36,
+     "kind": "layertap",
+     "label": "Backspace",
+     "sub": "長押し L11",
+     "tap": "BACKSPACE",
+     "hold": "Layer 11",
+     "layer": 11
+    },
+    {
+     "pos": 37,
+     "kind": "layertap",
+     "label": "Enter",
+     "sub": "長押し L4",
+     "tap": "ENTER",
+     "hold": "Layer 4",
+     "layer": 4
+    },
+    {
+     "pos": 38,
+     "kind": "key",
+     "label": "Alt R",
+     "sub": null,
+     "tap": "RIGHT_ALT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "key",
+     "label": "F18",
+     "sub": null,
+     "tap": "F18",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "layertap",
+     "label": "Esc",
+     "sub": "長押し L18",
+     "tap": "ESC",
+     "hold": "Layer 18",
+     "layer": 18
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 1,
+   "name": "MAC",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "Close",
+     "sub": null,
+     "tap": "Z",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "Refresh",
+     "sub": null,
+     "tap": "F",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "key",
+     "label": "New Tab",
+     "sub": null,
+     "tap": "LEFT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "All",
+     "sub": null,
+     "tap": "S",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "Save",
+     "sub": null,
+     "tap": "N",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "key",
+     "label": "Find",
+     "sub": null,
+     "tap": "G",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "key",
+     "label": "Undo",
+     "sub": null,
+     "tap": "R",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "Cut",
+     "sub": null,
+     "tap": "M",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "key",
+     "label": "Paste",
+     "sub": null,
+     "tap": "K",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "key",
+     "label": "Cmd L",
+     "sub": null,
+     "tap": "LGUI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "key",
+     "label": "Ctrl L",
+     "sub": null,
+     "tap": "LCTRL",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "layertap",
+     "label": "Tab",
+     "sub": "長押し L12",
+     "tap": "TAB",
+     "hold": "Layer 12",
+     "layer": 12
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "key",
+     "label": "Shift+Ctrl+D",
+     "sub": null,
+     "tap": "LS(LC(D))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 2,
+   "name": "IPAD",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "Close",
+     "sub": null,
+     "tap": "Z",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "Refresh",
+     "sub": null,
+     "tap": "F",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "key",
+     "label": "New Tab",
+     "sub": null,
+     "tap": "LEFT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "All",
+     "sub": null,
+     "tap": "S",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "Save",
+     "sub": null,
+     "tap": "N",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "key",
+     "label": "Find",
+     "sub": null,
+     "tap": "G",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "key",
+     "label": "Undo",
+     "sub": null,
+     "tap": "R",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "Cut",
+     "sub": null,
+     "tap": "M",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "key",
+     "label": "Paste",
+     "sub": null,
+     "tap": "K",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "key",
+     "label": "Cmd L",
+     "sub": null,
+     "tap": "LGUI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "key",
+     "label": "Ctrl L",
+     "sub": null,
+     "tap": "LCTRL",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "macro",
+     "label": "音声入力",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 3,
+   "name": "IPAD_JP",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "かなQ",
+     "sub": null,
+     "tap": "Y",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "key",
+     "label": "かなX",
+     "sub": null,
+     "tap": "Y",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "key",
+     "label": "かなC",
+     "sub": null,
+     "tap": "K",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "key",
+     "label": "かなJ",
+     "sub": null,
+     "tap": "Y",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 4,
+   "name": "fx_arrow",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "F7",
+     "sub": null,
+     "tap": "F7",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "key",
+     "label": "F8",
+     "sub": null,
+     "tap": "F8",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "F9",
+     "sub": null,
+     "tap": "F9",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "key",
+     "label": "F12",
+     "sub": null,
+     "tap": "F12",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "mouse",
+     "label": "戻る",
+     "sub": null,
+     "tap": "MB4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "Home",
+     "sub": null,
+     "tap": "HOME",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "key",
+     "label": "↑",
+     "sub": null,
+     "tap": "UP_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "key",
+     "label": "End",
+     "sub": null,
+     "tap": "END",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "key",
+     "label": "PgUp",
+     "sub": null,
+     "tap": "PAGE_UP",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "key",
+     "label": "Shift+Win+S",
+     "sub": null,
+     "tap": "LS(LG(S))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "F4",
+     "sub": null,
+     "tap": "F4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "F5",
+     "sub": null,
+     "tap": "F5",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "key",
+     "label": "F6",
+     "sub": null,
+     "tap": "F6",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "key",
+     "label": "F11",
+     "sub": null,
+     "tap": "F11",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "Ctrl+W",
+     "sub": null,
+     "tap": "LC(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "←",
+     "sub": null,
+     "tap": "LEFT_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "key",
+     "label": "↓",
+     "sub": null,
+     "tap": "DOWN_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "key",
+     "label": "→",
+     "sub": null,
+     "tap": "RIGHT_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "key",
+     "label": "PgDn",
+     "sub": null,
+     "tap": "PAGE_DOWN",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "key",
+     "label": "Alt+PrtSc",
+     "sub": null,
+     "tap": "LA(PRINTSCREEN)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "key",
+     "label": "F1",
+     "sub": null,
+     "tap": "F1",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "F2",
+     "sub": null,
+     "tap": "F2",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "key",
+     "label": "F3",
+     "sub": null,
+     "tap": "F3",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "key",
+     "label": "F10",
+     "sub": null,
+     "tap": "F10",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "macro",
+     "label": "YT",
+     "sub": "F19+Space",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": "F",
+     "sub": null,
+     "tap": "F",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "key",
+     "label": "F19",
+     "sub": null,
+     "tap": "F19",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール→",
+    "ccw": "スクロール←",
+    "role": "scroll",
+    "note": "スクロール3倍速"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 5,
+   "name": "APPLE_FX",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "key",
+     "label": "Shift+Cmd+4",
+     "sub": null,
+     "tap": "LS(LG(N4))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "Cmd+W",
+     "sub": null,
+     "tap": "LG(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "key",
+     "label": "Shift+Cmd+3",
+     "sub": null,
+     "tap": "LS(LG(N3))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 6,
+   "name": "youtube",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "macro",
+     "label": "L0へ",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "Ctrl+W",
+     "sub": null,
+     "tap": "LC(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "key",
+     "label": "F",
+     "sub": null,
+     "tap": "F",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "key",
+     "label": "T",
+     "sub": null,
+     "tap": "T",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "key",
+     "label": "Esc",
+     "sub": null,
+     "tap": "ESCAPE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "key",
+     "label": "Space",
+     "sub": null,
+     "tap": "SPACE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "mouse",
+     "label": "戻る",
+     "sub": null,
+     "tap": "MB4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "key",
+     "label": "↑",
+     "sub": null,
+     "tap": "UP_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "key",
+     "label": "F19",
+     "sub": null,
+     "tap": "F19",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "key",
+     "label": "Space",
+     "sub": null,
+     "tap": "SPACE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "media",
+     "label": "再生/停止",
+     "sub": "長押し L4",
+     "tap": "C_PLAY_PAUSE",
+     "hold": "Layer 4",
+     "layer": 4
+    },
+    {
+     "pos": 38,
+     "kind": "key",
+     "label": "←",
+     "sub": null,
+     "tap": "LEFT_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "key",
+     "label": "↓",
+     "sub": null,
+     "tap": "DOWN_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "key",
+     "label": "→",
+     "sub": null,
+     "tap": "RIGHT_ARROW",
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 7,
+   "name": "APPLE_YOUTUBE",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "Cmd+W",
+     "sub": null,
+     "tap": "LG(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 8,
+   "name": "MOUSE",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "macro",
+     "label": "左クリック",
+     "sub": "離すと L19",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "mouse",
+     "label": "右クリック",
+     "sub": null,
+     "tap": "MB2",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "macro",
+     "label": "Exit",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "macro",
+     "label": "左クリック",
+     "sub": "離すと L19",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "macro",
+     "label": "左クリック",
+     "sub": "離すと L19",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "mouse",
+     "label": "右クリック",
+     "sub": null,
+     "tap": "MB2",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "momentary",
+     "label": "L14",
+     "sub": "押下中のみ",
+     "tap": null,
+     "hold": null,
+     "layer": 14
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": "F20",
+     "sub": null,
+     "tap": "F20",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "mouse",
+     "label": "戻る",
+     "sub": null,
+     "tap": "MB4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "mouse",
+     "label": "進む",
+     "sub": null,
+     "tap": "MB5",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "toggle",
+     "label": "L8",
+     "sub": "ON / OFF",
+     "tap": null,
+     "hold": null,
+     "layer": 8
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "macro",
+     "label": "Exit",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 9,
+   "name": "seoto_ura",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "Win+.",
+     "sub": null,
+     "tap": "LG(PERIOD)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "key",
+     "label": "~",
+     "sub": null,
+     "tap": "TILDE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "Backspace",
+     "sub": null,
+     "tap": "BACKSPACE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "macro",
+     "label": "nn",
+     "sub": "ん",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "key",
+     "label": "-",
+     "sub": null,
+     "tap": "MINUS",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "macro",
+     "label": "っ",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": "!",
+     "sub": null,
+     "tap": "EXCLAMATION",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "key",
+     "label": "#",
+     "sub": null,
+     "tap": "HASH",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "key",
+     "label": "@",
+     "sub": null,
+     "tap": "AT_SIGN",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "key",
+     "label": "?",
+     "sub": null,
+     "tap": "QMARK",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 10,
+   "name": "IPAD_SEOTO",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "macro",
+     "label": "nn",
+     "sub": "ん",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 11,
+   "name": "MARK",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "key",
+     "label": "`",
+     "sub": null,
+     "tap": "GRAVE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "'",
+     "sub": null,
+     "tap": "SINGLE_QUOTE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "key",
+     "label": "\"",
+     "sub": null,
+     "tap": "DOUBLE_QUOTES",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "$",
+     "sub": null,
+     "tap": "DOLLAR",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "key",
+     "label": "\\",
+     "sub": null,
+     "tap": "BACKSLASH",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "[",
+     "sub": null,
+     "tap": "LEFT_BRACKET",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "key",
+     "label": "]",
+     "sub": null,
+     "tap": "RIGHT_BRACKET",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "key",
+     "label": "|",
+     "sub": null,
+     "tap": "PIPE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "%",
+     "sub": null,
+     "tap": "PERCENT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": ";",
+     "sub": null,
+     "tap": "SEMI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "key",
+     "label": ":",
+     "sub": null,
+     "tap": "COLON",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "key",
+     "label": "/",
+     "sub": null,
+     "tap": "SLASH",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "(",
+     "sub": null,
+     "tap": "LEFT_PARENTHESIS",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "key",
+     "label": ")",
+     "sub": null,
+     "tap": "RIGHT_PARENTHESIS",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "^",
+     "sub": null,
+     "tap": "CARET",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "key",
+     "label": "_",
+     "sub": null,
+     "tap": "UNDER",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": "{",
+     "sub": null,
+     "tap": "LEFT_BRACE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "key",
+     "label": "}",
+     "sub": null,
+     "tap": "RIGHT_BRACE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "VOL-",
+    "ccw": "VOL+",
+    "role": "volume"
+   },
+   "trackball": {
+    "role": "snipe",
+    "label": "スナイプ"
+   }
+  },
+  {
+   "index": 12,
+   "name": "NUMBER_SCROLL",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "Ctrl+Win+←",
+     "sub": null,
+     "tap": "LC(LG(LEFT_ARROW))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "key",
+     "label": "Win+↑",
+     "sub": null,
+     "tap": "LEFT_GUI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "Ctrl+Win+→",
+     "sub": null,
+     "tap": "LC(LG(RIGHT_ARROW))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "key",
+     "label": "/",
+     "sub": null,
+     "tap": "KP_SLASH",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "7",
+     "sub": null,
+     "tap": "NUMBER_7",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "key",
+     "label": "8",
+     "sub": null,
+     "tap": "NUMBER_8",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "key",
+     "label": "9",
+     "sub": null,
+     "tap": "NUMBER_9",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "key",
+     "label": "-",
+     "sub": null,
+     "tap": "KP_MINUS",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "Win+←",
+     "sub": null,
+     "tap": "LEFT_GUI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "Win+↓",
+     "sub": null,
+     "tap": "LEFT_GUI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "key",
+     "label": "Win+→",
+     "sub": null,
+     "tap": "LEFT_GUI",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "×",
+     "sub": null,
+     "tap": "KP_MULTIPLY",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "4",
+     "sub": null,
+     "tap": "NUMBER_4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "key",
+     "label": "5",
+     "sub": null,
+     "tap": "NUMBER_5",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "key",
+     "label": "6",
+     "sub": null,
+     "tap": "NUMBER_6",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "key",
+     "label": "+",
+     "sub": null,
+     "tap": "KP_PLUS",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "key",
+     "label": "Home",
+     "sub": null,
+     "tap": "HOME",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "key",
+     "label": "PgDn",
+     "sub": null,
+     "tap": "PAGE_DOWN",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "End",
+     "sub": null,
+     "tap": "END",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "key",
+     "label": "PgUp",
+     "sub": null,
+     "tap": "PAGE_UP",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "key",
+     "label": "_",
+     "sub": null,
+     "tap": "UNDER",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": "1",
+     "sub": null,
+     "tap": "NUMBER_1",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "key",
+     "label": "2",
+     "sub": null,
+     "tap": "NUMBER_2",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "key",
+     "label": "3",
+     "sub": null,
+     "tap": "NUMBER_3",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "key",
+     "label": "Enter",
+     "sub": null,
+     "tap": "ENTER",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "layertap",
+     "label": "0",
+     "sub": "長押し L20",
+     "tap": "NUMBER_0",
+     "hold": "Layer 20",
+     "layer": 20
+    },
+    {
+     "pos": 38,
+     "kind": "key",
+     "label": "0",
+     "sub": null,
+     "tap": "NUMBER_0",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "key",
+     "label": ".",
+     "sub": null,
+     "tap": "DOT",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "key",
+     "label": "=",
+     "sub": null,
+     "tap": "EQUAL",
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "↓",
+    "ccw": "↑",
+    "role": "other"
+   },
+   "trackball": {
+    "role": "blocked",
+    "label": "無効"
+   }
+  },
+  {
+   "index": 13,
+   "name": "MAC_NUMBER",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "Ctrl+←",
+     "sub": null,
+     "tap": "LC(LEFT)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "key",
+     "label": "Ctrl+Alt+Cmd+↑",
+     "sub": null,
+     "tap": "LC(LA(LG(UP)))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "Ctrl+→",
+     "sub": null,
+     "tap": "LC(RIGHT)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "Ctrl+Alt+Cmd+←",
+     "sub": null,
+     "tap": "LC(LA(LG(LEFT)))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "Ctrl+Alt+Cmd+↓",
+     "sub": null,
+     "tap": "LC(LA(LG(DOWN)))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "key",
+     "label": "Ctrl+Alt+Cmd+→",
+     "sub": null,
+     "tap": "LC(LA(LG(RIGHT)))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 14,
+   "name": "trackball_scroll",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "scroll",
+    "label": "スクロール"
+   }
+  },
+  {
+   "index": 15,
+   "name": "mouse_slow_1to",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "snipe",
+    "label": "スナイプ"
+   }
+  },
+  {
+   "index": 16,
+   "name": "browser",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "Ctrl+W",
+     "sub": null,
+     "tap": "LC(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "key",
+     "label": "Shift+Ctrl+Tab",
+     "sub": null,
+     "tap": "LS(LC(TAB))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "key",
+     "label": "Ctrl+Tab",
+     "sub": null,
+     "tap": "LC(TAB)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "Shift+Ctrl+T",
+     "sub": null,
+     "tap": "LS(LC(T))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 17,
+   "name": "APPLE_BROWSER",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "Cmd+W",
+     "sub": null,
+     "tap": "LG(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "Shift+Cmd+T",
+     "sub": null,
+     "tap": "LS(LG(T))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 18,
+   "name": "WIRELESS",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "macro",
+     "label": "Prof0",
+     "sub": "BT0 → Win",
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 1,
+     "kind": "macro",
+     "label": "Prof1",
+     "sub": "BT1 → Mac",
+     "tap": null,
+     "hold": null,
+     "layer": 1
+    },
+    {
+     "pos": 2,
+     "kind": "macro",
+     "label": "Prof2",
+     "sub": "BT2 → Win",
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 3,
+     "kind": "macro",
+     "label": "Prof3",
+     "sub": "BT3 → Win",
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 4,
+     "kind": "macro",
+     "label": "Prof4",
+     "sub": "BT4 → iPad",
+     "tap": null,
+     "hold": null,
+     "layer": 2
+    },
+    {
+     "pos": 5,
+     "kind": "macro",
+     "label": "Prof0",
+     "sub": "BT0 → Win",
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 6,
+     "kind": "macro",
+     "label": "Prof1",
+     "sub": "BT1 → Mac",
+     "tap": null,
+     "hold": null,
+     "layer": 1
+    },
+    {
+     "pos": 7,
+     "kind": "macro",
+     "label": "Prof2",
+     "sub": "BT2 → Win",
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 8,
+     "kind": "macro",
+     "label": "Prof3",
+     "sub": "BT3 → Win",
+     "tap": null,
+     "hold": null,
+     "layer": 0
+    },
+    {
+     "pos": 9,
+     "kind": "macro",
+     "label": "Prof4",
+     "sub": "BT4 → iPad",
+     "tap": null,
+     "hold": null,
+     "layer": 2
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "system",
+     "label": "BLE",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "system",
+     "label": "USB",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "system",
+     "label": "BT4切断",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "macro",
+     "label": "Sleep",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "system",
+     "label": "BT消去",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "macro",
+     "label": "L12へ",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": 12
+    },
+    {
+     "pos": 30,
+     "kind": "system",
+     "label": "BT全消去",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "system",
+     "label": "Boot",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "system",
+     "label": "Boot",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "system",
+     "label": "Studio",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "→",
+    "ccw": "←",
+    "role": "other"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 19,
+   "name": "CLICK_REPEAT",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "macro",
+     "label": "左クリック",
+     "sub": "離すと L19",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "macro",
+     "label": "左クリック",
+     "sub": "離すと L19",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "macro",
+     "label": "左クリック",
+     "sub": "離すと L19",
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 20,
+   "name": "fx_arrow_number",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "key",
+     "label": "F7",
+     "sub": null,
+     "tap": "F7",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "key",
+     "label": "F8",
+     "sub": null,
+     "tap": "F8",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "key",
+     "label": "F9",
+     "sub": null,
+     "tap": "F9",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "key",
+     "label": "F12",
+     "sub": null,
+     "tap": "F12",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "mouse",
+     "label": "戻る",
+     "sub": null,
+     "tap": "MB4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "key",
+     "label": "Home",
+     "sub": null,
+     "tap": "HOME",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "key",
+     "label": "↑",
+     "sub": null,
+     "tap": "UP_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "key",
+     "label": "End",
+     "sub": null,
+     "tap": "END",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "key",
+     "label": "PgUp",
+     "sub": null,
+     "tap": "PAGE_UP",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "key",
+     "label": "Shift+Win+S",
+     "sub": null,
+     "tap": "LS(LG(S))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "key",
+     "label": "F4",
+     "sub": null,
+     "tap": "F4",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "key",
+     "label": "F5",
+     "sub": null,
+     "tap": "F5",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "key",
+     "label": "F6",
+     "sub": null,
+     "tap": "F6",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "key",
+     "label": "F11",
+     "sub": null,
+     "tap": "F11",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "Ctrl+W",
+     "sub": null,
+     "tap": "LC(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "key",
+     "label": "←",
+     "sub": null,
+     "tap": "LEFT_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "key",
+     "label": "↓",
+     "sub": null,
+     "tap": "DOWN_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "key",
+     "label": "→",
+     "sub": null,
+     "tap": "RIGHT_ARROW",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "key",
+     "label": "PgDn",
+     "sub": null,
+     "tap": "PAGE_DOWN",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "key",
+     "label": "Alt+PrtSc",
+     "sub": null,
+     "tap": "LA(PRINTSCREEN)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "key",
+     "label": "F1",
+     "sub": null,
+     "tap": "F1",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "key",
+     "label": "F2",
+     "sub": null,
+     "tap": "F2",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "key",
+     "label": "F3",
+     "sub": null,
+     "tap": "F3",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "key",
+     "label": "F10",
+     "sub": null,
+     "tap": "F10",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "key",
+     "label": "Space",
+     "sub": null,
+     "tap": "SPACE",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "key",
+     "label": "F",
+     "sub": null,
+     "tap": "F",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "none",
+     "label": "—",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "key",
+     "label": "F19",
+     "sub": null,
+     "tap": "F19",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll",
+    "note": "スクロール3倍速"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 21,
+   "name": "APPLE_FX_NUMBER",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "key",
+     "label": "Shift+Cmd+4",
+     "sub": null,
+     "tap": "LS(LG(N4))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "key",
+     "label": "Cmd+W",
+     "sub": null,
+     "tap": "LG(W)",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "key",
+     "label": "Shift+Cmd+3",
+     "sub": null,
+     "tap": "LS(LG(N3))",
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  },
+  {
+   "index": 22,
+   "name": "RESERVED_2",
+   "keys": [
+    {
+     "pos": 0,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 1,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 2,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 3,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 4,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 5,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 6,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 7,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 8,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 9,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 10,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 11,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 12,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 13,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 14,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 15,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 16,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 17,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 18,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 19,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 20,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 21,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 22,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 23,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 24,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 25,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 26,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 27,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 28,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 29,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 30,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 31,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 32,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 33,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 34,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 35,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 36,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 37,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 38,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 39,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    },
+    {
+     "pos": 40,
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
+     "tap": null,
+     "hold": null,
+     "layer": null
+    }
+   ],
+   "encoder_left": {
+    "cw": "スクロール↓",
+    "ccw": "スクロール↑",
+    "role": "scroll"
+   },
+   "trackball": {
+    "role": "cursor",
+    "label": "カーソル"
+   }
+  }
+ ]
+}
