@@ -16,6 +16,12 @@ namespace LiNEA40KeymapDisplay
     /// The master's thumb position simply tracks the background value —
     /// it has no absolute meaning of its own, and only the background and
     /// foreground values are persisted.
+    ///
+    /// v0.5.2: the theme combo lists ライト first (the first-launch
+    /// default is now light). The slider labels spell out the v0.5.2
+    /// grouping: "背景（下部）" fades only the case below the header
+    /// band, while "キー・文字・帯" fades the caps/labels AND the header
+    /// band together with the header text.
     /// </summary>
     public sealed class SettingsForm : Form
     {
@@ -109,7 +115,7 @@ namespace LiNEA40KeymapDisplay
             Controls.Add(_masterBar);
             Controls.Add(_masterValue);
 
-            Controls.Add(MakeRowLabel("背景", 50));
+            Controls.Add(MakeRowLabel("背景（下部）", 50));
             _bgBar = MakeSlider(50);
             _bgValue = MakeValueLabel(50);
             _bgBar.ValueChanged += (s, e) =>
@@ -124,7 +130,7 @@ namespace LiNEA40KeymapDisplay
             Controls.Add(_bgBar);
             Controls.Add(_bgValue);
 
-            Controls.Add(MakeRowLabel("キー・文字", 86));
+            Controls.Add(MakeRowLabel("キー・文字・帯", 86));
             _fgBar = MakeSlider(86);
             _fgValue = MakeValueLabel(86);
             _fgBar.ValueChanged += (s, e) =>
@@ -150,12 +156,14 @@ namespace LiNEA40KeymapDisplay
                 Size = new Size(120, 24),
                 DropDownStyle = ComboBoxStyle.DropDownList,
             };
-            _themeCombo.Items.Add("ダーク");
+            // v0.5.2: light is listed first (it is also the first-launch
+            // default). Index 0 = light, index 1 = dark.
             _themeCombo.Items.Add("ライト");
+            _themeCombo.Items.Add("ダーク");
             _themeCombo.SelectedIndexChanged += (s, e) =>
             {
                 if (_loading) return;
-                _main.Settings.LightTheme = _themeCombo.SelectedIndex == 1;
+                _main.Settings.LightTheme = _themeCombo.SelectedIndex == 0;
                 _main.ApplyWindowSettings();
             };
             Controls.Add(themeLabel);
@@ -307,7 +315,7 @@ namespace LiNEA40KeymapDisplay
             _bgValue.Text = _bgBar.Value + "%";
             _fgBar.Value = Math.Max(0, Math.Min(100, s.ForegroundTransparency));
             _fgValue.Text = _fgBar.Value + "%";
-            _themeCombo.SelectedIndex = s.LightTheme ? 1 : 0;
+            _themeCombo.SelectedIndex = s.LightTheme ? 0 : 1;
             _topMostBox.Checked = s.TopMost;
             _clickThroughBox.Checked = s.ClickThrough;
             _autoStartBox.Checked = s.AutoStart;

@@ -34,8 +34,14 @@ namespace LiNEA40KeymapDisplay
         /// </summary>
         public int ForegroundTransparency { get; set; } = 0;
 
-        /// <summary>v0.3: false = dark theme (default), true = light theme.</summary>
-        public bool LightTheme { get; set; } = false;
+        /// <summary>
+        /// v0.3: false = dark theme, true = light theme.
+        /// v0.5.2: the first-launch default is the LIGHT theme. This
+        /// initializer only fills in the value when no settings file (or no
+        /// LightTheme entry in it) exists; a theme the user already saved
+        /// is loaded as-is and never overridden.
+        /// </summary>
+        public bool LightTheme { get; set; } = true;
 
         public bool TopMost { get; set; } = true;
         public bool ClickThrough { get; set; } = false;

@@ -23,10 +23,12 @@ namespace LiNEA40KeymapDisplay
     ///
     /// <see cref="Get"/> returns a copy whose foreground colors have their
     /// alpha scaled by the foreground-transparency factor. Two colors are
-    /// NOT scaled: <see cref="Bg"/> and <see cref="HeaderBand"/> — their
-    /// alpha is governed by the background-transparency setting at draw
-    /// time (the header band additionally keeps a minimum alpha floor so
-    /// the strip stays hit-testable).
+    /// NOT scaled here: <see cref="Bg"/> (its alpha is governed by the
+    /// background-transparency setting at draw time) and
+    /// <see cref="HeaderBand"/> (returned raw; since v0.5.2 MainForm draws
+    /// it with the FOREGROUND alpha, so the band fades together with the
+    /// header text — it additionally keeps a minimum alpha floor so the
+    /// strip stays hit-testable).
     /// </summary>
     public sealed class Palette
     {
@@ -80,8 +82,9 @@ namespace LiNEA40KeymapDisplay
         /// <summary>
         /// The palette for a theme with the foreground alpha applied.
         /// fgAlpha is 0–255 (255 = foreground fully opaque). Bg and
-        /// HeaderBand are returned unscaled: their alpha comes from the
-        /// background setting.
+        /// HeaderBand are returned unscaled: Bg's alpha comes from the
+        /// background setting at draw time, HeaderBand's from the
+        /// foreground alpha at draw time (v0.5.2).
         /// </summary>
         public static Palette Get(bool light, int fgAlpha)
         {

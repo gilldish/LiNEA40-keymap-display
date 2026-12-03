@@ -58,10 +58,20 @@ namespace LiNEA40KeymapDisplay
     /// it over the header strip, the × button and the resize corners, so
     /// those stay interactive. The HitTest zones classify the cursor, so
     /// the two mechanisms can never disagree.
-    /// To keep the header strip hit-testable even at 100% background
-    /// transparency (a fully transparent pixel is skipped by the window
-    /// manager's own hit test), the header band is always painted with at
-    /// least alpha 12 — visually negligible, but non-zero.
+    /// To keep the header strip hit-testable even at 100% transparency
+    /// of the group it belongs to (a fully transparent pixel is skipped
+    /// by the window manager's own hit test), the header band is always
+    /// painted with at least alpha 12 — visually negligible, but
+    /// non-zero.
+    ///
+    /// v0.5.2: the header band moved from the background transparency
+    /// group to the foreground ("キー・文字") group: its fill alpha is
+    /// the foreground alpha, so the band fades together with the header
+    /// text it carries. The background fill now paints only the case
+    /// area below the band. The window frame (Palette.Border) was
+    /// already a foreground element and is unchanged — there is no
+    /// separate band outline. Also, the light theme is now the
+    /// first-launch default (see AppSettings).
     ///
     /// The displayed layer is KeyboardState.DisplayLayer: the firmware layer,
     /// with an immediate tentative prediction while a layer-tap key is held
@@ -1110,21 +1120,30 @@ namespace LiNEA40KeymapDisplay
             // transparency factor.
             int fgTransparency = Math.Max(0, Math.Min(100, _settings.ForegroundTransparency));
             _fgFactor = (100 - fgTransparency) / 100f;
-            _pal = Palette.Get(_settings.LightTheme, (int)Math.Round(_fgFactor * 255));
+            int fgAlpha = (int)Math.Round(_fgFactor * 255);
+            _pal = Palette.Get(_settings.LightTheme, fgAlpha);
 
             int transparency = Math.Max(0, Math.Min(100, _settings.BackgroundTransparency));
             int bgAlpha = (int)Math.Round((100 - transparency) / 100.0 * 255);
 
-            // Background: only this fill follows the background setting.
+            // Background: only this fill follows the background setting,
+            // and since v0.5.2 it covers ONLY the area below the header
+            // band (the case behind the keys).
             using (var bg = new SolidBrush(Color.FromArgb(bgAlpha, _pal.Bg)))
             {
-                g.FillRectangle(bg, ClientRectangle);
+                g.FillRectangle(bg, 0, HeaderHeight, ClientSize.Width,
+                    ClientSize.Height - HeaderHeight);
             }
             // Header band: the palette's band colour (dark slate in the
-            // dark theme, light in the light theme since v0.5), with a
-            // minimum alpha so the strip stays hit-testable
-            // (drag / right-click / close button) even at 100% transparency.
-            int headerAlpha = Math.Max(bgAlpha, 12);
+            // dark theme, light in the light theme since v0.5). v0.5.2:
+            // the band belongs to the FOREGROUND group — its alpha is the
+            // foreground alpha, the same factor the palette applied to
+            // the header text, so band and text always fade together and
+            // keep their contrast relationship. The minimum alpha of 12
+            // is unchanged, so the strip stays hit-testable
+            // (drag / right-click / close button) even at 100% foreground
+            // transparency.
+            int headerAlpha = Math.Max(fgAlpha, 12);
             using (var bg = new SolidBrush(Color.FromArgb(headerAlpha, _pal.HeaderBand)))
             {
                 g.FillRectangle(bg, 0, 0, ClientSize.Width, HeaderHeight);
