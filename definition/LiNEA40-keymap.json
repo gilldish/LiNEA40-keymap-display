@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T09:32:28+00:00",
+ "generated_at": "2026-12-08T17:16:09+09:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "2e9e3cf"
+  "commit": "156f2a4"
  },
  "layout": {
   "keys": [
@@ -2705,10 +2705,10 @@
     },
     {
      "pos": 5,
-     "kind": "trans",
-     "label": "▽",
+     "kind": "mouse",
+     "label": "戻る",
      "sub": null,
-     "tap": null,
+     "tap": "MB4",
      "hold": null,
      "layer": null
     },
@@ -2903,10 +2903,10 @@
     },
     {
      "pos": 27,
-     "kind": "mouse",
-     "label": "戻る",
+     "kind": "key",
+     "label": "F19",
      "sub": null,
-     "tap": "MB4",
+     "tap": "F19",
      "hold": null,
      "layer": null
     },
@@ -2921,10 +2921,10 @@
     },
     {
      "pos": 29,
-     "kind": "key",
-     "label": "F19",
+     "kind": "trans",
+     "label": "▽",
      "sub": null,
-     "tap": "F19",
+     "tap": null,
      "hold": null,
      "layer": null
     },
@@ -5010,9 +5010,9 @@
     {
      "pos": 5,
      "kind": "key",
-     "label": "/",
+     "label": "-",
      "sub": null,
-     "tap": "KP_SLASH",
+     "tap": "KP_MINUS",
      "hold": null,
      "layer": null
     },
@@ -5046,9 +5046,9 @@
     {
      "pos": 9,
      "kind": "key",
-     "label": "-",
+     "label": "/",
      "sub": null,
-     "tap": "KP_MINUS",
+     "tap": "KP_SLASH",
      "hold": null,
      "layer": null
     },
@@ -5100,9 +5100,9 @@
     {
      "pos": 15,
      "kind": "key",
-     "label": "×",
+     "label": "+",
      "sub": null,
-     "tap": "KP_MULTIPLY",
+     "tap": "KP_PLUS",
      "hold": null,
      "layer": null
     },
@@ -5136,9 +5136,9 @@
     {
      "pos": 19,
      "kind": "key",
-     "label": "+",
+     "label": "×",
      "sub": null,
-     "tap": "KP_PLUS",
+     "tap": "KP_MULTIPLY",
      "hold": null,
      "layer": null
     },
@@ -7439,10 +7439,10 @@
     },
     {
      "pos": 19,
-     "kind": "macro",
-     "label": "Sleep",
+     "kind": "media",
+     "label": "C_SLEEP",
      "sub": null,
-     "tap": null,
+     "tap": "C_SLEEP",
      "hold": null,
      "layer": null
     },
