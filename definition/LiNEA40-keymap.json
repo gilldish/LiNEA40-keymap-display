@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T17:16:09+09:00",
+ "generated_at": "2026-12-08T17:30:08+09:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "156f2a4"
+  "commit": "7f7924f"
  },
  "layout": {
   "keys": [
@@ -7439,10 +7439,10 @@
     },
     {
      "pos": 19,
-     "kind": "media",
-     "label": "C_SLEEP",
+     "kind": "macro",
+     "label": "Sleep",
      "sub": null,
-     "tap": "C_SLEEP",
+     "tap": null,
      "hold": null,
      "layer": null
     },
