@@ -38,8 +38,9 @@ see make_v10.py in the parent project):
     (ZMK resolves sensor events through active layers; layer 0 always
     applies). The JSON stores the *effective* encoder role per layer.
   * Trackball roles come from the keymap's &trackball_listener overrides
-    (layer 12 = blocked, layer 14 = scroll) and the right overlay's
-    pmw3610 snipe-layers (11, 15 = snipe); everything else is cursor.
+    (layer 12 = blocked, layer 14 = scroll, layers 11/15 = snipe via the
+    snipe override; older bases used the right overlay's pmw3610
+    snipe-layers); everything else is cursor.
 """
 
 import argparse
@@ -358,7 +359,9 @@ CUSTOM_LABELS = {
     "ipad_nn": ("nn", "ん"), "nn": ("nn", "ん"),
     "small_tsu": ("っ", None),
     "click_and_exit": ("左クリック", "離すと L19"),
-    "mouse_exit_mo9": ("Exit", None),
+    "mouse_exit_mo9": ("スナイプ", "L8抜け+保持 L15"),
+    "youtube_exit_escape": ("Esc+L0へ", "Escして L0復帰"),
+    "scroll_snipe_td": ("スクロール", "1回保持L14・2回L15"),
     "youtube_space": ("YT", "F19+Space"),
     "sleep": ("Sleep", None),
     "win_arrow_left": ("Win+←", None), "win_arrow_down": ("Win+↓", None),
@@ -568,10 +571,17 @@ class Interpreter:
             return self.interpret_morph(pos, beh, name, apple)
         if 'macro' in compat:
             return self.interpret_macro(pos, beh, name, params, apple)
+        if compat == 'zmk,behavior-tap-dance':
+            label, sub = CUSTOM_LABELS.get(
+                name, (name.replace('_', ' ')[:16], None))
+            return key_entry(pos, 'macro', label, sub)
         if compat == 'zmk,behavior-toggle-layer':
             lay = int(params[0])
             mode = beh.props.get('toggle-mode', 'toggle')
-            sub = {'on': 'ON', 'off': 'OFF'}.get(mode, 'ON / OFF')
+            if mode == 'off':
+                return key_entry(pos, 'toggle', f"L{lay}を抜ける", None,
+                                 layer=lay)
+            sub = {'on': 'ON'}.get(mode, 'ON / OFF')
             return key_entry(pos, 'toggle', f"L{lay}", sub, layer=lay)
         if compat == 'zmk,behavior-sticky-key':
             lay = int(params[0]) if params else None
@@ -593,6 +603,11 @@ class Interpreter:
             lay = int(hold_param)
             return key_entry(pos, 'layertap', label, f"長押し L{lay}",
                              tap=tap, hold=f"Layer {lay}", layer=lay)
+        if beh.name == 'rshift_mt':
+            # Hold side is right Shift plus guard layer 22; the user-facing
+            # function is Shift (layer 22 only suppresses mouse-layer entry).
+            return key_entry(pos, 'holdtap', label, '長押し Shift R',
+                             tap=tap, hold='RIGHT_SHIFT')
         # Hold side is a macro (e.g. number12_lt -> number12_hold):
         # find the momentary layer it activates.
         hold_beh = self.behaviors.get(hold_tok[0])
@@ -780,6 +795,10 @@ def trackball_roles(keymap_text, snipe_layers):
             scroll_layers.update(ov["layers"])
         if 'zip_trackball_block' in ov["processors"]:
             blocked_layers.update(ov["layers"])
+        # Zephyr 4.1 base: snipe moved from the PMW3610 driver's
+        # snipe-layers into a listener override (scaler + snipe rotation).
+        if 'zip_trackball_rotate_snipe' in ov["processors"]:
+            snipe_layers.update(ov["layers"])
     roles = {}
     for lay in blocked_layers:
         roles[lay] = ("blocked", "無効")

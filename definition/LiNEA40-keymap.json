@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T17:30:08+09:00",
+ "generated_at": "2026-12-19T21:38:55+09:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "7f7924f"
+  "commit": "ab611d1"
  },
  "layout": {
   "keys": [
@@ -2742,11 +2742,11 @@
     {
      "pos": 9,
      "kind": "macro",
-     "label": "L0へ",
-     "sub": null,
+     "label": "Esc+L0へ",
+     "sub": "Escして L0復帰",
      "tap": null,
      "hold": null,
-     "layer": 0
+     "layer": null
     },
     {
      "pos": 10,
@@ -3491,30 +3491,30 @@
     },
     {
      "pos": 7,
-     "kind": "macro",
-     "label": "左クリック",
-     "sub": "離すと L19",
+     "kind": "trans",
+     "label": "▽",
+     "sub": null,
      "tap": null,
      "hold": null,
      "layer": null
     },
     {
      "pos": 8,
-     "kind": "mouse",
-     "label": "右クリック",
-     "sub": null,
-     "tap": "MB2",
-     "hold": null,
-     "layer": null
+     "kind": "layertap",
+     "label": "W",
+     "sub": "長押し L16",
+     "tap": "W",
+     "hold": "Layer 16",
+     "layer": 16
     },
     {
      "pos": 9,
-     "kind": "macro",
-     "label": "Exit",
+     "kind": "toggle",
+     "label": "L8を抜ける",
      "sub": null,
      "tap": null,
      "hold": null,
-     "layer": null
+     "layer": 8
     },
     {
      "pos": 10,
@@ -3599,12 +3599,12 @@
     },
     {
      "pos": 19,
-     "kind": "momentary",
-     "label": "L14",
-     "sub": "押下中のみ",
+     "kind": "macro",
+     "label": "スクロール",
+     "sub": "1回保持L14・2回L15",
      "tap": null,
      "hold": null,
-     "layer": 14
+     "layer": null
     },
     {
      "pos": 20,
@@ -3735,8 +3735,8 @@
     {
      "pos": 34,
      "kind": "macro",
-     "label": "Exit",
-     "sub": null,
+     "label": "スナイプ",
+     "sub": "L8抜け+保持 L15",
      "tap": null,
      "hold": null,
      "layer": null
