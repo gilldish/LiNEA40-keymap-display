@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T13:21:13+00:00",
+ "generated_at": "2026-12-19T17:41:13+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "a3d4038"
+  "commit": "ec7d6f4"
  },
  "layout": {
   "keys": [
@@ -6653,10 +6653,10 @@
     },
     {
      "pos": 17,
-     "kind": "trans",
-     "label": "▽",
+     "kind": "key",
+     "label": "Ctrl+R",
      "sub": null,
-     "tap": null,
+     "tap": "LC(R)",
      "hold": null,
      "layer": null
     },
