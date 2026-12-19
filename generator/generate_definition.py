@@ -361,7 +361,7 @@ CUSTOM_LABELS = {
     "click_and_exit": ("左クリック", "離すと L19"),
     "mouse_exit_mo9": ("スナイプ", "L8抜け+保持 L15"),
     "youtube_exit_escape": ("Esc+L0へ", "Escして L0復帰"),
-    "scroll_snipe_td": ("スクロール", "1回保持L14・2回L15"),
+    "scroll_snipe_dth": ("スクロール", "即時・2回でスナイプ"),
     "youtube_space": ("YT", "F19+Space"),
     "sleep": ("Sleep", None),
     "win_arrow_left": ("Win+←", None), "win_arrow_down": ("Win+↓", None),
@@ -574,7 +574,7 @@ class Interpreter:
             return self.interpret_morph(pos, beh, name, apple)
         if 'macro' in compat:
             return self.interpret_macro(pos, beh, name, params, apple)
-        if compat == 'zmk,behavior-tap-dance':
+        if compat in ('zmk,behavior-tap-dance', 'zmk,behavior-double-tap-hold'):
             label, sub = CUSTOM_LABELS.get(
                 name, (name.replace('_', ' ')[:16], None))
             return key_entry(pos, 'macro', label, sub)
