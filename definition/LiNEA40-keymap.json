@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T12:49:36+00:00",
+ "generated_at": "2026-12-19T13:05:55+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "88b75e1"
+  "commit": "860d7cc"
  },
  "layout": {
   "keys": [
@@ -3599,12 +3599,12 @@
     },
     {
      "pos": 19,
-     "kind": "macro",
+     "kind": "momentary",
      "label": "スクロール",
-     "sub": "1回保持L14・2回L15",
+     "sub": "押下中のみ L14",
      "tap": null,
      "hold": null,
-     "layer": null
+     "layer": 14
     },
     {
      "pos": 20,

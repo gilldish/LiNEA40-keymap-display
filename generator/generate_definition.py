@@ -361,7 +361,6 @@ CUSTOM_LABELS = {
     "click_and_exit": ("左クリック", "離すと L19"),
     "mouse_exit_mo9": ("スナイプ", "L8抜け+保持 L15"),
     "youtube_exit_escape": ("Esc+L0へ", "Escして L0復帰"),
-    "scroll_snipe_td": ("スクロール", "1回保持L14・2回L15"),
     "youtube_space": ("YT", "F19+Space"),
     "sleep": ("Sleep", None),
     "win_arrow_left": ("Win+←", None), "win_arrow_down": ("Win+↓", None),
@@ -523,6 +522,9 @@ class Interpreter:
                              tap=key, hold=f"Layer {lay}", layer=lay)
         if name == 'mo':
             lay = int(params[0])
+            if lay == 14:
+                return key_entry(pos, 'momentary', 'スクロール',
+                                 '押下中のみ L14', layer=lay)
             return key_entry(pos, 'momentary', f"L{lay}", '押下中のみ',
                              layer=lay)
         if name == 'tog':
