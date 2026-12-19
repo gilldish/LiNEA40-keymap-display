@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T21:38:55+09:00",
+ "generated_at": "2026-12-19T12:49:36+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "ab611d1"
+  "commit": "88b75e1"
  },
  "layout": {
   "keys": [
@@ -3491,8 +3491,8 @@
     },
     {
      "pos": 7,
-     "kind": "trans",
-     "label": "▽",
+     "kind": "none",
+     "label": "—",
      "sub": null,
      "tap": null,
      "hold": null,
@@ -3500,11 +3500,11 @@
     },
     {
      "pos": 8,
-     "kind": "layertap",
-     "label": "W",
-     "sub": "長押し L16",
-     "tap": "W",
-     "hold": "Layer 16",
+     "kind": "momentary",
+     "label": "L16",
+     "sub": "押下中のみ",
+     "tap": null,
+     "hold": null,
      "layer": 16
     },
     {
