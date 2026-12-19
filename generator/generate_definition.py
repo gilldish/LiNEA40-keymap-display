@@ -361,6 +361,7 @@ CUSTOM_LABELS = {
     "click_and_exit": ("左クリック", "離すと L19"),
     "mouse_exit_mo9": ("スナイプ", "L8抜け+保持 L15"),
     "youtube_exit_escape": ("Esc+L0へ", "Escして L0復帰"),
+    "scroll_snipe_td": ("スクロール", "1回保持L14・2回L15"),
     "youtube_space": ("YT", "F19+Space"),
     "sleep": ("Sleep", None),
     "win_arrow_left": ("Win+←", None), "win_arrow_down": ("Win+↓", None),
