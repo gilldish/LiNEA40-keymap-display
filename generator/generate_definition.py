@@ -649,9 +649,11 @@ class Interpreter:
         return key_entry(pos, 'key', label, sub, tap=tap)
 
     def interpret_macro(self, pos, beh, name, params, apple):
-        if name == 'select_profile':
-            prof = int(params[0])
-            dest_layer = int(params[1])
+        if name.startswith('select_profile_'):
+            # select_profile_N macros (2026-12-22): profile N, base layer fixed
+            # per profile (BT0/2/3 -> Win base 0, BT1 -> Mac 1, BT4 -> iPad 2).
+            prof = int(name.rsplit('_', 1)[1])
+            dest_layer = {0: 0, 1: 1, 2: 0, 3: 0, 4: 2}[prof]
             dest = {0: 'Win', 1: 'Mac', 2: 'iPad'}.get(dest_layer, f"L{dest_layer}")
             return key_entry(pos, 'macro', f"Prof{prof}", f"BT{prof} → {dest}",
                              layer=dest_layer)

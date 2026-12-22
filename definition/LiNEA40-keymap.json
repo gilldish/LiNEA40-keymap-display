@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T05:46:14+00:00",
+ "generated_at": "2026-12-22T06:41:45+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "27c5d1b"
+  "commit": "879d57f"
  },
  "layout": {
   "keys": [
