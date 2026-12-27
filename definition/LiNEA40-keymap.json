@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T13:59:54+00:00",
+ "generated_at": "2026-12-27T18:08:43+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "d1edea12f025ae6edafd120a3e6178326601bbdd"
+  "commit": "nemu-link-local"
  },
  "layout": {
   "keys": [
@@ -7484,9 +7484,9 @@
     },
     {
      "pos": 24,
-     "kind": "trans",
-     "label": "▽",
-     "sub": null,
+     "kind": "system",
+     "label": "BLE/2.4G",
+     "sub": "切替",
      "tap": null,
      "hold": null,
      "layer": null
