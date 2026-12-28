@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:08:43+00:00",
+ "generated_at": "2026-12-28T05:39:07+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
@@ -7475,8 +7475,8 @@
     },
     {
      "pos": 23,
-     "kind": "trans",
-     "label": "▽",
+     "kind": "system",
+     "label": "BLE",
      "sub": null,
      "tap": null,
      "hold": null,
@@ -7485,8 +7485,8 @@
     {
      "pos": 24,
      "kind": "system",
-     "label": "BLE/2.4G",
-     "sub": "切替",
+     "label": "2.4G",
+     "sub": null,
      "tap": null,
      "hold": null,
      "layer": null
