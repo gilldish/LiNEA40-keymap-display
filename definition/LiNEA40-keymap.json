@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T05:39:07+00:00",
+ "generated_at": "2026-12-30T15:51:06+00:00",
  "source": {
   "repo": "gilldish/zmk-config-LiNEA40",
   "file": "config/LiNEA40.keymap",
-  "commit": "nemu-link-local"
+  "commit": "ea23ae23eedce32bf19a98dcdddec546ccea846e"
  },
  "layout": {
   "keys": [
@@ -6065,10 +6065,10 @@
     },
     {
      "pos": 37,
-     "kind": "trans",
-     "label": "▽",
+     "kind": "mouse",
+     "label": "戻る",
      "sub": null,
-     "tap": null,
+     "tap": "MB4",
      "hold": null,
      "layer": null
     },
@@ -7475,8 +7475,8 @@
     },
     {
      "pos": 23,
-     "kind": "system",
-     "label": "BLE",
+     "kind": "trans",
+     "label": "▽",
      "sub": null,
      "tap": null,
      "hold": null,
@@ -7484,8 +7484,8 @@
     },
     {
      "pos": 24,
-     "kind": "system",
-     "label": "2.4G",
+     "kind": "trans",
+     "label": "▽",
      "sub": null,
      "tap": null,
      "hold": null,
